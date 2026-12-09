@@ -1,0 +1,8 @@
+C:\Users\user\source\repos\PickMeToDoServer\PickMeToDoServer\obj\Debug\net8.0\PickMeToDoServer.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\PickMeToDoServer\PickMeToDoServer\obj\Debug\net8.0\PickMeToDoServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\PickMeToDoServer\PickMeToDoServer\obj\Debug\net8.0\PickMeToDoServer.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\PickMeToDoServer\PickMeToDoServer\obj\Debug\net8.0\PickMeToDoServer.AssemblyInfo.cs
+C:\Users\user\source\repos\PickMeToDoServer\PickMeToDoServer\obj\Debug\net8.0\PickMeToDoServer.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\PickMeToDoServer\PickMeToDoServer\obj\Debug\net8.0\PickMeToDoServer.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\user\source\repos\PickMeToDoServer\PickMeToDoServer\obj\Debug\net8.0\PickMeToDoServer.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\user\source\repos\PickMeToDoServer\PickMeToDoServer\obj\Debug\net8.0\PickMeToDoServer.sourcelink.json
